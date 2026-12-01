@@ -7,7 +7,7 @@ public class MainNotificacion {
         Notificacion n1 = new NotificacionEmail(
                 "ana@correo.com", "Entrega aprobada", "Resultado");
         Notificacion n2 = new NotificacionSMS(
-                "0999999999", "Sistema", 1234);
+                "0999999999", "Sistema", "Codigo: 1234");
         Notificacion n3 = new NotificacionPush(
                 "usuario01", "Nueva version disponible", "AppMovil");
 

@@ -10,6 +10,6 @@ public class NotificacionPush extends Notificacion {
 
     @Override
     public String enviar() {
-        return "";
+        return aplicacionOrigen;
     }
 }

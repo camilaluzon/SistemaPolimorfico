@@ -10,13 +10,13 @@ public class GestorNotificacion {
     }
 
     public void agregar(Notificacion notificacion) {
-        // Completar
+        notificaciones.add(notificacion);
     }
 
     public String enviarTodas() {
         String resultado = "";
         for (Notificacion n : notificaciones) {
-            // Invocar n.enviar()
+            n.enviar();
         }
         return resultado;
     }

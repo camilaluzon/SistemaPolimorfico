@@ -1,15 +1,15 @@
 package notificaciones.modelo;
 
 public class NotificacionSMS extends Notificacion {
-    private int numeroReminente;
+    private String numeroReminente;
 
-    public NotificacionSMS(String destinatario, String mensaje, int numeroReminente) {
+    public NotificacionSMS(String destinatario, String mensaje, String numeroReminente) {
         super(destinatario, mensaje);
         this.numeroReminente = numeroReminente;
     }
 
     @Override
     public String enviar() {
-        return "";
+        return numeroReminente;
     }
 }
