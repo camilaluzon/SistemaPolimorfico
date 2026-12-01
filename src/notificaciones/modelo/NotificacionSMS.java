@@ -12,4 +12,6 @@ public class NotificacionSMS extends Notificacion {
     public String enviar() {
         return numeroReminente;
     }
+
+
 }
