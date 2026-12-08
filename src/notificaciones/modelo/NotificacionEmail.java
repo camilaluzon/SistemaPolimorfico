@@ -10,6 +10,6 @@ public class NotificacionEmail extends Notificacion {
 
     @Override
     public String enviar() {
-        return asunto;
+        return mostrarInformacion() + " Asunto: " + asunto;
     }
 }

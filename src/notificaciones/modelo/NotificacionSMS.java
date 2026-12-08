@@ -10,7 +10,7 @@ public class NotificacionSMS extends Notificacion {
 
     @Override
     public String enviar() {
-        return numeroReminente;
+        return mostrarInformacion() + " Numero de Reminente: " + numeroReminente;
     }
 
 

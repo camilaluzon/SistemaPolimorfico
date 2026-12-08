@@ -16,7 +16,7 @@ public class GestorNotificacion {
     public String enviarTodas() {
         String resultado = "";
         for (Notificacion n : notificaciones) {
-            n.enviar();
+            resultado += n.enviar() + "\n";
         }
         return resultado;
     }
